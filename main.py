@@ -39,9 +39,10 @@ the same data answer identically):
   on the last batch are rejected anyway, and a late entry has no time to
   recover its costs).
 
-  Backtest (exact replay of the kit harness fill model, confirmed byte-equal
-  against the kit's own grade-local on this bot): dev window +$3.69 (8
-  trades, 0.62% max drawdown); the previous day's dev window +$1.58 (10
+  Backtest (exact replay of the kit harness fill model, confirmed against
+  the kit's own grade-local on this bot): dev window +$3.69 (8 trades,
+  0.62% max drawdown, kit grade-local net PnL 3.686618 USDC, L1 regrade
+  reproduced byte for byte); the previous day's dev window +$1.35 (10
   trades). Both windows positive with the same parameters, and the three
   neighbouring parameter sets are positive on both windows too, so the
   result is not a single lucky point.
